@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA"
+    tools:context=".RegisterActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Join the Network"
+                android:textColor="#6C5CE7"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="25dp"/>
+
+            <EditText
+                android:id="@+id/editRegName"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/search_bar_background"
+                android:hint="Full Name"
+                android:paddingStart="15dp"
+                android:layout_marginBottom="12dp"
+                android:inputType="textPersonName"/>
+
+            <EditText
+                android:id="@+id/editRegEmail"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/search_bar_background"
+                android:hint="Email Address"
+                android:paddingStart="15dp"
+                android:layout_marginBottom="12dp"
+                android:inputType="textEmailAddress"/>
+
+            <EditText
+                android:id="@+id/regPhone"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/search_bar_background"
+                android:hint="Phone Number"
+                android:paddingStart="15dp"
+                android:layout_marginBottom="12dp"
+                android:inputType="phone"/>
+
+            <EditText
+                android:id="@+id/regAddress"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/search_bar_background"
+                android:hint="City / Address"
+                android:paddingStart="15dp"
+                android:layout_marginBottom="15dp"
+                android:inputType="textPostalAddress"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Skill You Offer (Have):"
+                android:textColor="#2C3E50"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="5dp"/>
+
+            <EditText
+                android:id="@+id/editRegSkillHave"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/search_bar_background"
+                android:hint="e.g. Java, Graphic Design"
+                android:paddingStart="15dp"
+                android:layout_marginBottom="15dp"
+                android:inputType="text"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Skill You Need (Want):"
+                android:textColor="#2C3E50"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="5dp"/>
+
+            <EditText
+                android:id="@+id/editRegSkillWant"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/search_bar_background"
+                android:hint="e.g. Python, Marketing"
+                android:paddingStart="15dp"
+                android:layout_marginBottom="15dp"
+                android:inputType="text"/>
+
+            <EditText
+                android:id="@+id/editRegPassword"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/search_bar_background"
+                android:hint="Password (Min 6 chars)"
+                android:paddingStart="15dp"
+                android:layout_marginBottom="25dp"
+                android:inputType="textPassword"/>
+
+            <Button
+                android:id="@+id/btnRegisterSubmit"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/gradient_button_background"
+                android:text="CREATE PROFESSIONAL PROFILE"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:layout_marginBottom="30dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
